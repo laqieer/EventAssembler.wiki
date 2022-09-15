@@ -17,3 +17,20 @@
 1. Save output with sharing
 
 # FAQ
+
+## Generic
+
+1. I cannot pick the file  
+Change the ROM file's extension to `.bin` and script file's extension to `.txt`, because `.gba` and `.event` are not supported on some platforms.
+1. I cannot find the output file
+You need to save it with sharing, because your file is copied to app cache folder first and it is hard to access on some platforms.
+1. `#include` doesn't work
+You need to open included files as script
+
+## Windows
+
+## macOS
+
+## Android
+
+## iOS
