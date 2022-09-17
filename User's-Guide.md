@@ -56,3 +56,7 @@ Android app cannot access user's files unless it is permitted by user. Accept it
 ## iOS
 1. Where can I download it?  
 Download link for iOS is not provided, because I need to pay annual fee to join Apple Developer Program to release app on iOS. Build it from source by yourself.
+
+## Web
+1. How to update?
+Clear browser cache.
