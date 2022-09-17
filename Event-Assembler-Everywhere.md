@@ -8,11 +8,15 @@ Run Event Assembler everywhere!
 <img height="500" src="https://user-images.githubusercontent.com/8841957/190668152-71f0cfd9-7d6e-436b-ac10-ea17eb62cf7f.png">
 
 # Release
-## [GUI](https://github.com/laqieer/EventAssembler/releases/latest): Windows, macOS, Android, iOS
-## Core: Windows, macOS, Linux, Android, iOS
+## [Web](https://laqieer.github.io/EventAssembler/)
+support: Apple Safari, Google Chrome, Microsoft Edge, Mozilla Firefox
+## [App with GUI](https://github.com/laqieer/EventAssembler/releases/latest)
+support: Windows, macOS, Android, iOS
+## Core
+support: Windows, macOS, Linux, Android, iOS
    - [Core](https://github.com/laqieer/Event-Assembler/releases/latest)
    - [ColorzCore](https://github.com/laqieer/ColorzCore/releases/latest)
 
 # Notice
-- You needn't download Core if you install GUI.
+- You needn't download Core if you install App with GUI.
 - App on iOS is not available yet because you need to pay annual fee to join Apple Developer Program to release it, but you can build it from source code by yourself.
